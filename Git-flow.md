@@ -34,7 +34,7 @@ Les branches de sous-projet (`blog` par exemple) sont des branches sur lesquelle
 
 Les fonctionnalités simples et les correctifs non urgents qui ne sont pas liés à un sous-projet spécifique passent par les « branches de correctifs/fonctionnalités ». Comme pour les branches de sous-projet, lorsque le développeur est prêt pour une version, il crée une demande de fusion de la branche `sous-projet` vers `develop`. Un responsable du projet examinera ensuite la demande de fusion et une fois prête, elle sera fusionnée dans `develop`.
 
-## versions
+## Versions
 
 ### Gestion des versions
 

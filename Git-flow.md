@@ -38,8 +38,40 @@ Les fonctionnalités simples et les correctifs non urgents qui ne sont pas liés
 
 ### Gestion des versions
 
-Les versions génèrent une balise de version (`vx.x.x` pour les versions et `vx.x.x-beta.x` pour les versions préliminaires). Cette balise est créée avant un déploiement en PreProd ou Production et se base sur les commits depuis la dernière version. Il détermine comment incrémenter la balise de version en examinant les messages de validation, c'est pourquoi des validations conventionnelles sont nécessaires. En savoir plus sur les commits conventionnels et commitlint [ici](/wikis/commitlint).
+Les versions génèrent une balise de version (`vx.x.x` pour les versions et `vx.x.x-beta.x` pour les versions préliminaires). Cette balise est créée avant un déploiement en PreProd ou Production et se base sur les commits depuis la dernière version. Il détermine comment incrémenter la balise de version en examinant les messages de validation, c'est pourquoi des validations conventionnelles sont nécessaires. 
 
-## Spécificités à prendre en compte
+## Convention de commit
 
 
+Les messages de validation des commits dans ce référentiel doivent respecter les [conventional commit specification](https://www.conventionalcommits.org/fr/v1.0.0/).
+
+### A quick summary
+
+Les messages de commit doivent respecter la spécification suivante:
+
+```plaintext
+<type>(<optional scope>): <description>
+```
+
+### Type
+
+| Type | Description |
+|------|-------------|
+| docs | Spécifie les modifications uniquement dans la documentation du projet. |
+| feat | Spécifie une nouvelle fonctionnalité qui sera visible par l'utilisateur final. |
+| fix | Spécifie un bug fix. |
+| perf | Spécifie les modifications qui améliorent les performances. |
+| refactor | Spécifie un changement de code qui ne corrige pas de bug ni n'ajoute de fonctionnalité. |
+| revert | Utilisé uniquement par les responsables du projet. Annule un commit passé en cas de problèmes critiques avant le déploiement. |
+| test | Spécifie les modifications de code concernant uniquement les classes de test. |
+| admin | Spécifie les modifications de code concernant uniquement la partie administration. |
+
+### Scope
+
+Les scopes facultatives spécifient une partie du projet affectée par la validation. Par exemple, le sous-projet (ex : Blog) peut être un scope.
+
+### Exemple
+
+```plaintext
+feat(BLOG): Add time ago to single post page
+```

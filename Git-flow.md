@@ -1,10 +1,11 @@
-# Branches et versions
+# Git flow (Branches et versions)
 
 ## Exemple de base
 
 Considérez le diagramme de flux suivant :
 
-![Diagramme sans nom drawio (1)](https://github.com/krndeyedev/laravelSN-theCommunity/assets/14933061/deb01d1e-5717-4d0c-9d91-1fd6ed4e8c2b)
+![Diagramme sans nom drawio (2)](https://github.com/krndeyedev/laravelSN-theCommunity/assets/14933061/6b57bcdd-f81e-4b20-92ea-d36fb886a71b)
+
 
 Le diagramme représente une version simplifiée du flux git depuis la fonctionnalité et le correctif jusqu'à la version. Le référentiel contient 4 branches protégées : `main`, `beta`, `develop` et `hotfix`. Ce sont des branches dans lesquelles aucun développeur ne s'engagera et ne poussera directement, elles sont utilisées pour gérer les versions par les responsables du projet.
 
@@ -45,7 +46,7 @@ Les versions génèrent une balise de version (`vx.x.x` pour les versions et `vx
 
 Les messages de validation des commits dans ce référentiel doivent respecter les [conventional commit specification](https://www.conventionalcommits.org/fr/v1.0.0/).
 
-### A quick summary
+### Un résumé rapide
 
 Les messages de commit doivent respecter la spécification suivante:
 
